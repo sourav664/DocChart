@@ -1,0 +1,6 @@
+gradio
+langchain
+langgraph
+langchain-openai
+langchain-community
+docling
