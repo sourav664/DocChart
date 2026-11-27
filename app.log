@@ -1,0 +1,29 @@
+2026-11-27 12:14:57 | INFO | Processing new/changed documents...
+2026-11-27 12:14:57 | INFO | Processing and caching: C:\Users\soura\AppData\Local\Temp\gradio\3db037533ea5933cd16bb06b5622219124074ffb5f5cfd67eeed365dd4c731c2\DeepSeek Technical Report.pdf
+2026-11-27 12:21:44 | INFO | Total unique chunks: 29
+2026-11-27 12:21:44 | ERROR | Processing error: Could not import chromadb python package. Please install it with `pip install chromadb`.
+2026-11-27 12:24:44 | INFO | Processing new/changed documents...
+2026-11-27 12:24:44 | INFO | Loading from cache: C:\Users\soura\AppData\Local\Temp\gradio\3db037533ea5933cd16bb06b5622219124074ffb5f5cfd67eeed365dd4c731c2\DeepSeek Technical Report.pdf
+2026-11-27 12:24:44 | INFO | Total unique chunks: 29
+2026-11-27 12:25:23 | ERROR | Processing error: Error code: 401 - Incorrect API key provided: sk-proj-********************************************************************************************************************************************************UxEA. You can find your API key at https://platform.openai.com/account/api-keys.
+2026-11-27 12:27:47 | INFO | Processing new/changed documents...
+2026-11-27 12:27:47 | INFO | Loading from cache: C:\Users\soura\AppData\Local\Temp\gradio\3db037533ea5933cd16bb06b5622219124074ffb5f5cfd67eeed365dd4c731c2\DeepSeek Technical Report.pdf
+2026-11-27 12:27:47 | INFO | Total unique chunks: 29
+2026-11-27 12:27:51 | ERROR | Processing error: Error code: 404 - The model `text-embedding-3-medium` does not exist or you do not have access to it.
+2026-11-27 12:28:43 | INFO | Processing new/changed documents...
+2026-11-27 12:28:43 | INFO | Loading from cache: C:\Users\soura\AppData\Local\Temp\gradio\3db037533ea5933cd16bb06b5622219124074ffb5f5cfd67eeed365dd4c731c2\DeepSeek Technical Report.pdf
+2026-11-27 12:28:43 | INFO | Total unique chunks: 29
+2026-11-27 12:28:45 | ERROR | Processing error: Could not import rank_bm25, please install with `pip install rank_bm25`.
+2026-11-27 12:29:23 | INFO | Processing new/changed documents...
+2026-11-27 12:29:23 | INFO | Loading from cache: C:\Users\soura\AppData\Local\Temp\gradio\3db037533ea5933cd16bb06b5622219124074ffb5f5cfd67eeed365dd4c731c2\DeepSeek Technical Report.pdf
+2026-11-27 12:29:23 | INFO | Total unique chunks: 29
+2026-11-27 12:30:43 | INFO | Processing new/changed documents...
+2026-11-27 12:30:43 | INFO | Loading from cache: C:\Users\soura\AppData\Local\Temp\gradio\3db037533ea5933cd16bb06b5622219124074ffb5f5cfd67eeed365dd4c731c2\DeepSeek Technical Report.pdf
+2026-11-27 12:30:43 | INFO | Total unique chunks: 29
+2026-11-27 12:35:39 | INFO | Processing new/changed documents...
+2026-11-27 12:35:39 | INFO | Loading from cache: C:\Users\soura\AppData\Local\Temp\gradio\3db037533ea5933cd16bb06b5622219124074ffb5f5cfd67eeed365dd4c731c2\DeepSeek Technical Report.pdf
+2026-11-27 12:35:39 | INFO | Total unique chunks: 29
+2026-11-27 12:35:44 | ERROR | Processing error: 'AIMessage' object is not subscriptable
+2026-11-27 12:39:56 | INFO | Processing new/changed documents...
+2026-11-27 12:39:56 | INFO | Loading from cache: C:\Users\soura\AppData\Local\Temp\gradio\3db037533ea5933cd16bb06b5622219124074ffb5f5cfd67eeed365dd4c731c2\DeepSeek Technical Report.pdf
+2026-11-27 12:39:56 | INFO | Total unique chunks: 29

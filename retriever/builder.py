@@ -14,7 +14,7 @@ class RetrieverBuilder:
         """Initialize the retriever builder with embeddings."""
         
         openai_embeddings = OpenAIEmbeddings(
-            model="text-embedding-3-medium",
+            model="text-embedding-3-large",
             api_key=API_KEY,
             
             

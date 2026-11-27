@@ -11,7 +11,7 @@ class RelevanceChecker:
     def __init__(self):
         # Initialize the OpenAI Model
         self.model =ChatOpenAI(
-                        model="gpt-4o",
+                        model="gpt-4o-mini",
                         temperature=0.7,
                         api_key=API_KEY,
                         max_completion_tokens=10      
@@ -62,7 +62,7 @@ class RelevanceChecker:
         # Call the LLM
         try:
             response = self.model.invoke(
-                messages=[
+                input=[
                     {
                         "role": "user",
                         "content": prompt  # Changed from list to string
@@ -75,7 +75,7 @@ class RelevanceChecker:
 
         # Extract the content from the response
         try:
-            llm_response = response['choices'][0]['message']['content'].strip().upper()
+            llm_response = response.content.strip().upper()
             logger.debug(f"LLM response: {llm_response}")
         except (IndexError, KeyError) as e:
             logger.error(f"Unexpected response structure: {e}")

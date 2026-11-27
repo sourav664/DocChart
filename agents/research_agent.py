@@ -16,7 +16,7 @@ class ResearchAgent:
         # Initialize the OpenAI Model
         print("Initializing ResearchAgent with OpenAI Model...")
         self.model =ChatOpenAI(
-                model="gpt-4o",
+                model="gpt-4o-mini",
                 temperature=0.7,
                 api_key=API_KEY,
                 max_completion_tokens=300       
@@ -67,7 +67,7 @@ class ResearchAgent:
         try:
             print("Sending prompt to the model...")
             response = self.model.invoke(
-                messages=[
+               input=[
                     {
                         "role": "user",
                         "content": prompt  # Ensure content is a string
@@ -81,7 +81,7 @@ class ResearchAgent:
 
         # Extract and process the LLM's response
         try:
-            llm_response = response['choices'][0]['message']['content'].strip()
+            llm_response = response.content.strip()
             print(f"Raw LLM response:\n{llm_response}")
         except (IndexError, KeyError) as e:
             print(f"Unexpected response structure: {e}")
